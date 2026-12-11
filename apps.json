@@ -1,0 +1,50 @@
+{
+  "MESSAGE": "DATA FOUND",
+  "DATA": [
+    {
+      "id": 1,
+      "app_name": "Messages",
+      "app_description": "Private SMS & MMS inbox with themes, filters, scheduled texts, and backup.",
+      "app_link": "https://play.google.com/store/apps/details?id=com.pyrx.messages.app",
+      "app_icon": "https://raw.githubusercontent.com/rajs4it/gallery-marketing-icons/main/icons/messages.png",
+      "app_banner": "",
+      "app_screenshot": ""
+    },
+    {
+      "id": 2,
+      "app_name": "Messages: SMS & Phone Calls",
+      "app_description": "Text smarter with AI assistance, 1-tap OTP copy, dual SIM, and smart replies.",
+      "app_link": "https://play.google.com/store/apps/details?id=messenger.s4.sms.message.text.mensajes.mesaje.mensagem.chat",
+      "app_icon": "https://raw.githubusercontent.com/rajs4it/gallery-marketing-icons/main/icons/messages-sms.png",
+      "app_banner": "",
+      "app_screenshot": ""
+    },
+    {
+      "id": 3,
+      "app_name": "Alarm Clock",
+      "app_description": "Smart alarms with wake-up missions, world clock, timer and stopwatch.",
+      "app_link": "https://play.google.com/store/apps/details?id=com.tvra.alarm.app",
+      "app_icon": "https://raw.githubusercontent.com/rajs4it/gallery-marketing-icons/main/icons/alarm-clock.png",
+      "app_banner": "",
+      "app_screenshot": ""
+    },
+    {
+      "id": 4,
+      "app_name": "Phone Caller: Contacts",
+      "app_description": "Call, text, and find contacts fast with T9 search, favorites, and call blocking.",
+      "app_link": "https://play.google.com/store/apps/details?id=com.rvae.contact.app",
+      "app_icon": "https://raw.githubusercontent.com/rajs4it/gallery-marketing-icons/main/icons/phone-caller.png",
+      "app_banner": "",
+      "app_screenshot": ""
+    },
+    {
+      "id": 5,
+      "app_name": "All Email Login: Mail Hub",
+      "app_description": "All your email inboxes in one place — Gmail, Outlook, Yahoo & more.",
+      "app_link": "https://play.google.com/store/apps/details?id=com.zorp.allmail.app",
+      "app_icon": "https://raw.githubusercontent.com/rajs4it/gallery-marketing-icons/main/icons/all-email.png",
+      "app_banner": "",
+      "app_screenshot": ""
+    }
+  ]
+}
